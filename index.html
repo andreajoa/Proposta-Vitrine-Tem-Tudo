@@ -390,6 +390,38 @@
       text-align:center;
     }
 
+    .preview-grid{
+      display:grid;
+      grid-template-columns:1fr 1fr;
+      gap:28px;
+      align-items:center;
+    }
+    .preview-card{
+      background:white;
+      border:1px solid var(--line);
+      border-radius:28px;
+      padding:24px;
+      box-shadow:var(--shadow);
+    }
+    .preview-image{
+      width:100%;
+      display:block;
+      border-radius:20px;
+      border:1px solid var(--line);
+    }
+    .preview-points{
+      display:grid;
+      gap:12px;
+      margin-top:20px;
+    }
+    .preview-point{
+      display:flex;
+      gap:12px;
+      align-items:flex-start;
+      color:#475467;
+    }
+    .preview-point strong{color:var(--ink)}
+
     @media (max-width:900px){
       .hero-grid,.cost-box,.maintenance{grid-template-columns:1fr}
       .steps{grid-template-columns:1fr 1fr}
@@ -402,6 +434,7 @@
       h1{font-size:46px}
       .hero p{font-size:18px}
       .steps,.features,.plans{grid-template-columns:1fr}
+      .preview-grid{grid-template-columns:1fr}
       .compare{overflow-x:auto}
       .compare-row{min-width:720px}
       section{padding:54px 0}
@@ -449,6 +482,38 @@
         </aside>
       </div>
     </section>
+
+
+    <section>
+      <div class="wrap">
+        <div class="section-title">
+          <span>Prévia visual</span>
+          <h2>Um exemplo de como a sua loja pode ficar</h2>
+          <p>Para facilitar sua visualização, preparei um mockup com o nome <strong>Vitrine Tem Tudo</strong>, pensado para uma loja com variedade de produtos e estrutura profissional para vender.</p>
+        </div>
+
+        <div class="preview-grid">
+          <div class="preview-card">
+            <img class="preview-image" src="mockup-vitrine-tem-tudo.png" alt="Mockup da loja Vitrine Tem Tudo" />
+          </div>
+
+          <div class="preview-card">
+            <h3 style="margin-top:0;font-size:28px;line-height:1.1;letter-spacing:-.03em;">Essa é uma amostra do potencial da sua loja</h3>
+            <p style="color:var(--muted);font-size:17px;">
+              Esse layout é apenas uma proposta visual inicial, para mostrar como a sua loja pode transmitir profissionalismo,
+              organização e confiança logo no primeiro acesso.
+            </p>
+            <div class="preview-points">
+              <div class="preview-point"><span class="check-icon">✓</span><div><strong>Visual moderno</strong><br>Uma loja com aparência profissional e mais atrativa para o cliente.</div></div>
+              <div class="preview-point"><span class="check-icon">✓</span><div><strong>Categorias variadas</strong><br>Ideal para vender diferentes tipos de produtos em um só lugar.</div></div>
+              <div class="preview-point"><span class="check-icon">✓</span><div><strong>Estrutura para conversão</strong><br>Busca, destaque de promoções, produtos em evidência e navegação pensada para facilitar a compra.</div></div>
+              <div class="preview-point"><span class="check-icon">✓</span><div><strong>Base personalizável</strong><br>Cores, banners, categorias, textos e produtos podem ser ajustados ao seu gosto e à sua marca.</div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
 
     <section>
       <div class="wrap">
